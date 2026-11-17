@@ -1,5 +1,3 @@
-# Slash Protocol — DAO Governance Design
-
 ## Model
 
 Voting weight is locked supply. A cell owned by an address accrues weight when its lock expires no earlier than `snapshot_height + DAO_LOCK_MIN` (10 000 blocks). The snapshot height is fixed at proposal submission, so weight earned or burned inside the voting window cannot influence the outcome. Pristine (treasury-owned) cells never carry weight.
