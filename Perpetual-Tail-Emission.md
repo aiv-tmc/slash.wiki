@@ -1,11 +1,3 @@
-# Slash Protocol — Perpetual Tail Emission (Decision Record)
-
-**Status:** accepted (v0.3.1), supersedes the "fee-only tail" claims in
-`wiki.md` and the emission table in `README.md`.
-**Scope:** `chain.rs`, `state.rs`, `mining.rs`, tests, documentation.
-
----
-
 ## Decision
 
 The proof-of-work slot cell (`block.mined_cell`, one treasury-owned cell
