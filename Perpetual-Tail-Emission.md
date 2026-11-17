@@ -56,4 +56,3 @@ CONTRIBUTING.md:
   slot cell and preserves the conservation invariant.
 - `simulate_fee_only_tail` in `simulation.rs` — the subsidy-only view of
   the tail.
-
